@@ -1,3 +1,8 @@
+<iframe width="420" height="315"
+src="http://www.youtube.com/embed/XGSy3_Czz8k?autoplay=1">
+</iframe>
+
+
 /watch?v=RS_yyRk_dj8
 /watch?v=cwqhdRs4jyA
 /watch?v=jwRmxwh1G7s
